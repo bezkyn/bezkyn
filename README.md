@@ -11,8 +11,7 @@ Criei estes apps para o meu próprio uso. Deixei tudo aberto porque espero que s
 Baixar o Faxina: [.deb](https://github.com/bezkyn/Faxina/releases/latest/download/faxina.deb) · [.rpm](https://github.com/bezkyn/Faxina/releases/latest/download/faxina.rpm) · [Arch](https://github.com/bezkyn/Faxina/releases/latest/download/faxina.pkg.tar.zst) · [AppImage](https://github.com/bezkyn/Faxina/releases/latest/download/Faxina.AppImage)
 
 <p>
-  <a href="https://github.com/finanplus-web/finan_plus_android"><img src="imagens/finan.png" width="49%" alt="Finan+: suas contas do mês organizadas, com os dados criptografados no celular."></a>
-  <a href="https://github.com/bezkyn/Stride"><img src="imagens/stride.png" width="49%" align="right" alt="Stride: grava corrida, caminhada, pedal e trilha com GPS, sem anúncio e sem nuvem."></a>
+  <a href="https://github.com/finanplus-web/finan_plus_android"><img src="imagens/finan.png" width="50%" alt="Finan+: suas contas do mês organizadas, com os dados criptografados no celular."></a><a href="https://github.com/bezkyn/Stride"><img src="imagens/stride.png" width="50%" alt="Stride: grava corrida, caminhada, pedal e trilha com GPS, sem anúncio e sem nuvem."></a>
 </p>
 
 Baixar o Finan+: [F-Droid](https://f-droid.org/packages/com.finanplus/) · [APK](https://github.com/finanplus-web/finan_plus_android/releases/latest) · [Linux](https://github.com/finanplus-web/finan_plus_linux/releases/latest) · [Web](https://finanplus-web.github.io/finan_plus/)<br>
