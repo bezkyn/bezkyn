@@ -2,7 +2,7 @@
   <img src="imagens/capa.png" width="100%" alt="Apps para Linux e Android que não pedem conta. Código aberto, em português, e os seus dados ficam com você.">
 </p>
 
-Criei estes apps para o meu próprio uso. Deixei tudo aberto porque espero que sejam úteis para você também.
+Quero simplificar o uso do Linux com ferramentas que até quem está começando consegue entender. Também faço apps para Android. Crio tudo com o apoio da IA, primeiro para o meu próprio uso, e espero que os meus projetos sejam úteis para você também.
 
 <p>
   <a href="https://github.com/bezkyn/Faxina"><img src="imagens/faxina.png" width="100%" alt="Faxina: limpa, atualiza e remove programas no Linux. Mostra tudo antes de apagar."></a>
