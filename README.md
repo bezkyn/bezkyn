@@ -21,7 +21,7 @@ Baixar o Stride: [APK](https://github.com/bezkyn/Stride/releases/latest)
   <a href="https://github.com/Sonivell/Sonivell"><img src="imagens/sonivell.png" width="100%" alt="Sonivell: player para as músicas que você já tem. Ele escolhe a próxima pelo som, sem internet."></a>
 </p>
 
-Baixar o Sonivell: [Android e Linux](https://github.com/Sonivell/Sonivell/releases/latest)
+Baixar o Sonivell: [Android](https://github.com/Sonivell/Sonivell/releases/latest)
 
 ## Feitos com IA
 
